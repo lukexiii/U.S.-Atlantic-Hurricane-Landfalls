@@ -257,20 +257,21 @@ legend.onAdd = function () {
     div.innerHTML += '<b>Hurricane Landfalls per State</b><br />';
     //notice the class breaks entered at the end of the next 5 lines
     //the colors specify the shade of purple that we used to do the polygon shading
-    div.innerHTML += '<i style="background: ' + colors[4] + '; opacity: 0.5"></i><p>128</p>';
-    div.innerHTML += '<i style="background: ' + colors[3] + '; opacity: 0.5"></i><p>59-67</p>';
-    div.innerHTML += '<i style="background: ' + colors[2] + '; opacity: 0.5"></i><p>22-33</p>';
-    div.innerHTML += '<i style="background: ' + colors[1] + '; opacity: 0.5"></i><p>10-15</p>';
-    div.innerHTML += '<i style="background: ' + colors[0] + '; opacity: 0.5"></i><p>2-4</p>';
+    div.innerHTML += '<i style="background: ' + colors[5] + '; opacity: 0.5"></i><p>100</p>';
+    div.innerHTML += '<i style="background: ' + colors[4] + '; opacity: 0.5"></i><p>29-44</p>';
+    div.innerHTML += '<i style="background: ' + colors[3] + '; opacity: 0.5"></i><p>8-21</p>';
+    div.innerHTML += '<i style="background: ' + colors[2] + '; opacity: 0.5"></i><p>4-8</p>';
+    div.innerHTML += '<i style="background: ' + colors[1] + '; opacity: 0.5"></i><p>2</p>';
+	div.innerHTML += '<i style="background: ' + colors[0] + '; opacity: 0.5"></i><p>0</p>';
     //this line provides the legend title for the airbnb colored symbols
     div.innerHTML += '<hr><b>Hurricane Category<b><br />';
     //the next 3 lines call the airbnb icon along with its proper color
     //notice the names of the Airbnb property types listed within the <p> tags at the end of the lines
     div.innerHTML += '<i class="fa-solid fa-hurricane marker-color-1"></i><p>Category 1: 74-95mph</p>';
     div.innerHTML += '<i class="fa-solid fa-hurricane marker-color-2"></i><p>Category 2: 96-110mph</p>';
-    div.innerHTML += '<i class="fa-solid fa-hurricane marker-color-3"></i><p>Category 3: 111-129</p>';
-    div.innerHTML += '<i class="fa-solid fa-hurricane marker-color-4"></i><p>Category 4: 130-156</p>';
-    div.innerHTML += '<i class="fa-solid fa-hurricane marker-color-5"></i><p>Category 5: 157+</p>';
+    div.innerHTML += '<i class="fa-solid fa-hurricane marker-color-3"></i><p>Category 3: 111-129mph</p>';
+    div.innerHTML += '<i class="fa-solid fa-hurricane marker-color-4"></i><p>Category 4: 130-156mph</p>';
+    div.innerHTML += '<i class="fa-solid fa-hurricane marker-color-5"></i><p>Category 5: 157mph+</p>';
     // Return the Legend div containing the HTML content
     return div;
 };
