@@ -188,9 +188,6 @@ landfalls = L.geoJson.ajax("assets/landfalls.geojson",{
     attribution: 'Hurricane Data: NOAA HURDAT2 | Map Author: Luke Phelps'
 }).addTo(mymap);
 
-
-//Set function for color ramp
-colors = chroma.scale('Blues').colors(5);
  
 // this function manually defines my choropleth classification system
 
@@ -257,12 +254,12 @@ legend.onAdd = function () {
     div.innerHTML += '<b>Hurricane Landfalls per State</b><br />';
     //notice the class breaks entered at the end of the next 5 lines
     //the colors specify the shade of purple that we used to do the polygon shading
-    div.innerHTML += '<i style="background: ' + colors[5] + '; opacity: 0.5"></i><p>100</p>';
-    div.innerHTML += '<i style="background: ' + colors[4] + '; opacity: 0.5"></i><p>29-44</p>';
-    div.innerHTML += '<i style="background: ' + colors[3] + '; opacity: 0.5"></i><p>8-21</p>';
-    div.innerHTML += '<i style="background: ' + colors[2] + '; opacity: 0.5"></i><p>4-8</p>';
-    div.innerHTML += '<i style="background: ' + colors[1] + '; opacity: 0.5"></i><p>2</p>';
-	div.innerHTML += '<i style="background: ' + colors[0] + '; opacity: 0.5"></i><p>0</p>';
+    div.innerHTML += '<i style="background: ' + choroplethColors[4] + '; opacity: 0.6"></i><p>100</p>';
+	div.innerHTML += '<i style="background: ' + choroplethColors[3] + '; opacity: 0.6"></i><p>29-44</p>';
+	div.innerHTML += '<i style="background: ' + choroplethColors[2] + '; opacity: 0.6"></i><p>8-21</p>';
+	div.innerHTML += '<i style="background: ' + choroplethColors[1] + '; opacity: 0.6"></i><p>4-8</p>';
+	div.innerHTML += '<i style="background: ' + choroplethColors[0] + '; opacity: 0.6"></i><p>2</p>';
+div.innerHTML += '<i style="background: white; opacity: 0.6"></i><p>0</p>';
     //this line provides the legend title for the airbnb colored symbols
     div.innerHTML += '<hr><b>Hurricane Category<b><br />';
     //the next 3 lines call the airbnb icon along with its proper color
